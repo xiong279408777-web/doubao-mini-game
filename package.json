@@ -1,0 +1,49 @@
+{
+  "name": "joy-word-relief-game",
+  "version": "1.0.0",
+  "description": "喜人解压接词 Windows 桌面版",
+  "main": "main.js",
+  "author": "xiong279408777-web",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.xiong279408777.joywordgame",
+    "productName": "喜人解压接词",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "game-data.js",
+      "assets/**/*",
+      "audio/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "喜人解压接词",
+      "perMachine": false
+    }
+  }
+}
