@@ -1,7 +1,7 @@
 {
   "name": "joy-word-relief-game",
-  "version": "1.1.0",
-  "description": "喜人解压接词 Windows 桌面版（截图布局重制）",
+  "version": "1.2.0",
+  "description": "喜人解压接词 Windows 桌面版（广告横幅与界面重制）",
   "main": "main.js",
   "author": "xiong279408777-web",
   "license": "UNLICENSED",
